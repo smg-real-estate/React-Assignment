@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@babel/plugin-syntax-jsx": "7.29.17",
+    "@babel/plugin-syntax-jsx": "8.1.5",
     "@types/jest": "30.0.0",
     "@types/node": "24.19.4",
     "@types/react": "19.3.3",
