@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import listings from "assets/listings.json";
 import Header from "components/Header";
 
